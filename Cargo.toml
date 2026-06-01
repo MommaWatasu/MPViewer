@@ -1,0 +1,21 @@
+[package]
+name = "mpviewer"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "mpviewer"
+path = "src/main.rs"
+
+[dependencies]
+eframe = "0.29"
+egui = "0.29"
+rfd = "0.14"
+image = { version = "0.25", default-features = false, features = ["jpeg"] }
+quick-xml = "0.36"
+mp4 = "0.14"
+openh264 = { version = "0.6", features = ["source"] }
+crossbeam-channel = "0.5"
+anyhow = "1.0"
+log = "0.4"
+env_logger = "0.11"
